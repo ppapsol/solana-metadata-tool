@@ -1,0 +1,9 @@
+.env
+*.json
+*.key
+ppap-wallet.json
+id.json
+node_modules
+target
+dist
+.DS_Store
